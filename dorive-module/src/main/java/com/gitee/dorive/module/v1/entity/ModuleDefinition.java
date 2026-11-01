@@ -39,6 +39,7 @@ public class ModuleDefinition {
     private String version;
     private String description;
     private String type;
+    private List<String> labels;
     private List<String> tags;
     private List<String> profiles;
     private List<String> configs;
@@ -69,6 +70,7 @@ public class ModuleDefinition {
         String version = mainAttributes.getValue("X-Module-Version");
         String description = mainAttributes.getValue("X-Module-Description");
         String type = mainAttributes.getValue("X-Module-Type");
+        String labels = mainAttributes.getValue("X-Module-Labels");
         String tags = mainAttributes.getValue("X-Module-Tags");
 
         String profiles = mainAttributes.getValue("X-Module-Profiles");
@@ -92,6 +94,7 @@ public class ModuleDefinition {
         this.version = filterValue(version);
         this.description = filterValue(description);
         this.type = filterValue(type);
+        this.labels = filterValues(labels);
         this.tags = filterValues(tags);
 
         this.profiles = filterValues(profiles);
