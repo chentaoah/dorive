@@ -10,6 +10,7 @@ import org.springframework.boot.WebApplicationType;
 import org.springframework.boot.web.reactive.context.AnnotationConfigReactiveWebServerApplicationContext;
 import org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext;
 import org.springframework.context.ConfigurableApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 import org.springframework.core.env.ConfigurableEnvironment;
 
 public class ModuleApplicationContextFactory implements ApplicationContextFactory {
@@ -32,6 +33,9 @@ public class ModuleApplicationContextFactory implements ApplicationContextFactor
             }
             if (webApplicationType == WebApplicationType.SERVLET) {
                 return new AnnotationConfigServletWebServerApplicationContext(new ModuleDefaultListableBeanFactory());
+            }
+            if (webApplicationType == WebApplicationType.NONE) {
+                return new AnnotationConfigApplicationContext(new ModuleDefaultListableBeanFactory());
             }
             return ApplicationContextFactory.DEFAULT.create(webApplicationType);
 
