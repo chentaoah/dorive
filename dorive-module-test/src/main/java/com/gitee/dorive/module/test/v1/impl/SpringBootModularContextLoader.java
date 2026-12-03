@@ -7,6 +7,7 @@ package com.gitee.dorive.module.test.v1.impl;
 
 import cn.hutool.core.util.ReflectUtil;
 import com.gitee.dorive.module.v1.impl.SpringModularApplication;
+import com.gitee.dorive.module.v1.impl.factory.ModuleApplicationContextFactory;
 import com.gitee.dorive.module.v1.impl.factory.ModuleDefaultListableBeanFactory;
 import org.springframework.boot.ApplicationContextFactory;
 import org.springframework.boot.SpringApplication;
@@ -61,7 +62,7 @@ public class SpringBootModularContextLoader extends SpringBootContextLoader {
                     return new GenericWebApplicationContext(new ModuleDefaultListableBeanFactory());
                 }
             }
-            return ApplicationContextFactory.DEFAULT.create(webApplicationType);
+            return new ModuleApplicationContextFactory().create(webApplicationType);
         };
     }
 
