@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package com.gitee.dorive.module.v1.impl.environment;
+package com.gitee.dorive.webmvc.v1.impl.mvc;
 
 import cn.hutool.core.util.ReflectUtil;
 import cn.hutool.core.util.StrUtil;

@@ -44,6 +44,7 @@
         <module>dorive-module-test</module>
         <module>dorive-module-agent</module>
         <module>dorive-web</module>
+        <module>dorive-webmvc</module>
         <module>dorive-launcher</module>
     </modules>
 
