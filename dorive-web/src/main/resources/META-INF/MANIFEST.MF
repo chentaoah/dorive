@@ -10,12 +10,7 @@ X-Module-Tags: null
 X-Module-Profiles: null
 X-Module-Configs: null
 X-Module-Exports: **
-X-Module-Requires: ~,
- com.gitee.dorive.base.v1.definition.annotation.UniqueConstraint,
- com.gitee.dorive.base.v1.executor.api.Options,
- com.gitee.dorive.base.v1.executor.entity.qry.Example,
- com.gitee.dorive.base.v1.executor.entity.qry.Page,
- com.gitee.dorive.base.v1.executor.impl.util.ReflectUtils
+X-Module-Requires: null
 X-Module-Provides: null
 X-Module-Notifies: null
 X-Module-Waits: null
