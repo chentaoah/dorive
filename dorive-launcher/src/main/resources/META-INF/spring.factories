@@ -1,4 +1,3 @@
 # EnvironmentPostProcessor
 org.springframework.boot.env.EnvironmentPostProcessor=\
-com.gitee.dorive.module.v1.impl.environment.ModuleEnvironmentPostProcessor,\
-com.gitee.dorive.launcher.v1.configuration.DoriveMybatisPlusConfiguration
+com.gitee.dorive.module.v1.impl.environment.ModuleEnvironmentPostProcessor

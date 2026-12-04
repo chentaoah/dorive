@@ -1,4 +1,3 @@
 com.gitee.dorive.launcher.v1.configuration.DoriveModuleConfiguration
 com.gitee.dorive.launcher.v1.configuration.DoriveCoreConfiguration
-com.gitee.dorive.launcher.v1.configuration.DoriveMybatisPlusConfiguration
 com.gitee.dorive.launcher.v1.configuration.DoriveWebConfiguration
