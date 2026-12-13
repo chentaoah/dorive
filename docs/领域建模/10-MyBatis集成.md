@@ -49,7 +49,7 @@ public class Application {
 
 ## 3. 表信息
 
-Dorive 通过 MyBatis-Plus 的 `TableInfoHelper` 获取表信息。启动或构建仓储时如果拿不到 `TableInfo`，会报：
+Dorive 依赖 MyBatis-Plus 解析出的表信息（`TableInfo`）。如果启动或构建仓储时拿不到，会报：
 
 ```text
 The table info cannot be null!

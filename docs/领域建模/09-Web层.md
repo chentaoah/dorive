@@ -3,7 +3,7 @@
 `dorive-webmvc` 提供两件事：
 
 1. `ResObject` 统一返回结构（在 `dorive-web` 中）。
-2. 请求参数中的 `Date` 自动绑定（`ParameterControllerAdvice`）。
+2. 请求参数中的 `Date` 自动绑定。
 
 Dorive 不提供全局异常处理、认证授权、参数校验框架；这些需要业务项目自行实现。
 
@@ -112,22 +112,7 @@ public class OrderController {
 
 ## 3. 日期参数绑定
 
-`ParameterControllerAdvice` 注册了一个全局的 `Date` 编辑器：
-
-```java
-@RestControllerAdvice
-public class ParameterControllerAdvice {
-
-    @InitBinder
-    public void initBinder(WebDataBinder binder) {
-        binder.registerCustomEditor(Date.class, new PropertyEditorSupport() {
-            // ...
-        });
-    }
-}
-```
-
-支持的格式：
+框架为控制器参数中的 `Date` 注册了全局编辑器，无需额外配置。支持的格式：
 
 | 输入 | 解析 |
 | --- | --- |
