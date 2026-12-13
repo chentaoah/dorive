@@ -212,7 +212,7 @@ public class OrderController {
 - 解析后的路径类似 `/shop-order/v1/orders`。
 - 只有模块化启动（`SpringModularApplication` 或 Agent）才会注入该属性；普通 Spring Boot 启动使用会解析失败。
 
-详见 [模块定义文件](../微应用/04-模块定义文件.md)。
+详见 [模块定义文件](../微应用/07-模块定义文件.md)。
 
 ## 7. 跨域、认证、限流
 
