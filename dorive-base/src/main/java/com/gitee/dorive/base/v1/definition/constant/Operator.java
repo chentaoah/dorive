@@ -5,6 +5,11 @@
 
 package com.gitee.dorive.base.v1.definition.constant;
 
+/**
+ * 查询操作符常量。
+ * <p>
+ * 定义查询条件中使用的比较、集合、模糊匹配与逻辑操作符。
+ */
 public interface Operator {
     String EQ = "=";
     String NE = "<>";
