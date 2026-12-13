@@ -30,7 +30,6 @@ import static com.gitee.dorive.module.v1.impl.parser.AbstractModuleParser.PATH_M
 @Data
 @NoArgsConstructor
 public class ModuleDefinition {
-    private String origin;
     private String organization;
     private String project;
     private String domain;
@@ -60,7 +59,6 @@ public class ModuleDefinition {
         Assert.notNull(manifest, "The manifest can not be null!");
 
         Attributes mainAttributes = manifest.getMainAttributes();
-        String origin = mainAttributes.getValue("X-Module-Origin");
         String organization = mainAttributes.getValue("X-Module-Organization");
         String project = mainAttributes.getValue("X-Module-Project");
         String domain = mainAttributes.getValue("X-Module-Domain");
@@ -84,7 +82,6 @@ public class ModuleDefinition {
         String tablePrefix = mainAttributes.getValue("X-Module-Table-Prefix");
         String requestPrefix = mainAttributes.getValue("X-Module-Request-Prefix");
 
-        this.origin = filterValue(origin);
         this.organization = filterValue(organization);
         this.project = filterValue(project);
         this.domain = filterValue(domain);
