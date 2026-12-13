@@ -339,4 +339,4 @@ mybatis-plus:
 | 多数据源查询报错 | 使用了 `SQL_EXECUTE` | 改用 `QueryMode.STEPWISE` |
 | 自定义查询方法找不到 | 方法名不以 `select` / `query` 开头 | 改名 |
 
-下一步阅读 [微应用分册](../微应用/README.md)。
+下一步阅读 [微应用概述](../微应用/01-微应用概述.md)。
