@@ -182,7 +182,7 @@
 - 基础模块负责引入框架与公共依赖：`dorive-launcher`、Spring Boot 各 starter、日志、数据库驱动、Lombok、工具库等。
 - Lombok 由基础模块引入，父 POM 不设全局 `provided`。
 - 引入带日志的 starter 时排除 `spring-boot-starter-logging`，统一使用 log4j2。
-- 业务模块与加载模块依赖基础模块即可获得上述能力，不必重复引入。
+- 业务模块与加载模块无需重复引入上述依赖。
 
 基础模块在自己的 POM 中显式声明 `maven-jar-plugin` 并指定 `manifestFile`，配置与父 POM 相同。
 
@@ -205,7 +205,6 @@
 </dependencies>
 ```
 
-- 业务模块只依赖基础模块，不依赖其他业务模块。
 - 需要的基础服务、数据对象、事件对象都来自基础模块的契约包。
 - 业务库（如 `sa-token-spring-boot3-starter`）按模块需要引入，版本由父 POM 统一管理。
 - 打包方式保持默认 jar，继承父 POM 的 `maven-jar-plugin`，不需要额外的打包插件。
@@ -252,7 +251,7 @@
 </build>
 ```
 
-- 加载模块依赖基础模块与全部业务模块，每个 `${domain}` 一行。
+- 每个 `${domain}` 一行。
 - `spring-boot-maven-plugin` 的 `repackage` 负责打成可执行 jar，版本与 Spring Boot 保持一致。
 - 只有加载模块执行 `repackage`，基础模块与业务模块保持普通 jar，避免模块被再次打包成可执行包。
 
