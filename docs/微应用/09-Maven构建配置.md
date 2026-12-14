@@ -172,10 +172,15 @@
         <groupId>com.gitee.digital-engine</groupId>
         <artifactId>dorive-launcher</artifactId>
     </dependency>
+    <dependency>
+        <groupId>org.projectlombok</groupId>
+        <artifactId>lombok</artifactId>
+    </dependency>
 </dependencies>
 ```
 
-- 基础模块负责引入框架与公共依赖：`dorive-launcher`、Spring Boot 各 starter、日志、数据库驱动、工具库等。
+- 基础模块负责引入框架与公共依赖：`dorive-launcher`、Spring Boot 各 starter、日志、数据库驱动、Lombok、工具库等。
+- Lombok 由基础模块引入，父 POM 不设全局 `provided`。
 - 引入带日志的 starter 时排除 `spring-boot-starter-logging`，统一使用 log4j2。
 - 业务模块与加载模块依赖基础模块即可获得上述能力，不必重复引入。
 
