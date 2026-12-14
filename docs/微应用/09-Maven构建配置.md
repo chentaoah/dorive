@@ -184,7 +184,7 @@
 - 引入带日志的 starter 时排除 `spring-boot-starter-logging`，统一使用 log4j2。
 - 业务模块与加载模块依赖基础模块即可获得上述能力，不必重复引入。
 
-基础模块在自己的 POM 中显式声明 `maven-jar-plugin` 并指定 `manifestFile`，配置与父 POM 相同（见聚合 POM 片段）。
+基础模块在自己的 POM 中显式声明 `maven-jar-plugin` 并指定 `manifestFile`，配置与父 POM 相同。
 
 ## 业务模块 POM
 
@@ -260,5 +260,4 @@
 
 - `MANIFEST.MF` 与 `classpath.idx` 都放在 `src/main/resources/META-INF/` 下，Maven 默认资源拷贝会把它们带到 `target/classes/META-INF/`。
 - 父 POM 与基础模块均声明 `maven-jar-plugin` 的 `manifestFile`，负责把清单写入 jar。
-- `classpath.idx` 不需要打包配置，仅在本地运行、启动类位于 `target/classes/` 时被读取，打包进 jar 不生效，规则见 [动态链接文件](08-动态链接文件.md)。
-- 清单的内容与属性见 [模块定义文件](07-模块定义文件.md)。
+- `classpath.idx` 不需要打包配置，仅在本地运行、启动类位于 `target/classes/` 时被读取，打包进 jar 不生效。
